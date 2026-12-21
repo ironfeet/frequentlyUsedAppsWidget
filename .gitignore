@@ -1,0 +1,26 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Local environment & machine-specific files
+local.properties
+scripts/env.local.sh
+
+# IDE
+*.iml
+.idea/
+.DS_Store
+
+# Signing & packaged outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+*.hprof

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_bg">#F7F7F5</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="ink_primary">#1B1B1B</color>
+    <color name="ink_secondary">#5C5D5B</color>
+    <color name="accent_blue">#1E6FE0</color>
+    <color name="status_granted_bg">#E6F4EA</color>
+    <color name="status_warning_bg">#FEF3E2</color>
+    <color name="divider_subtle">#E4E4DF</color>
+</resources>

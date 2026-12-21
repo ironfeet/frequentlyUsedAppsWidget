@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Frequently Used Apps</string>
+    <string name="widget_name">Frequently used apps</string>
+    <string name="widget_description">Microsoft Launcher style Frequently Used Apps widget powered by Android Usage Access</string>
+    <string name="widget_header_title">Frequently used apps</string>
+    <string name="widget_overflow_desc">More options</string>
+    <string name="widget_grant_usage_banner">Usage Access needed — tap here to enable</string>
+    <string name="widget_empty">No apps to display</string>
+    <string name="menu_reverse_order">Reverse order</string>
+    <string name="menu_show_less">Show less</string>
+    <string name="menu_show_more">Show more</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_settings">Settings</string>
+
+    <string name="settings_subtitle">Exact Microsoft Launcher layout &amp; recency-decayed ranking</string>
+    <string name="done_apply_widget">Save &amp; Apply to Widget</string>
+    <string name="usage_status_granted_title">Usage Access granted</string>
+    <string name="usage_status_granted_desc">Ranking mirrors Microsoft Launcher using recency-decayed launch frequency (14-day half-life).</string>
+    <string name="usage_status_needed_title">Usage Access required</string>
+    <string name="usage_status_needed_desc">Tap Grant Usage Access. If Android shows Restricted setting, tap App Info → ⋮ → Allow restricted settings first.</string>
+    <string name="btn_grant_usage">Grant Usage Access</string>
+    <string name="btn_app_info">App Info</string>
+    <string name="btn_add_widget">Add Widget</string>
+    <string name="btn_refresh_now">Refresh Now</string>
+    <string name="add_widget_manual_hint">Long-press your home screen → Widgets → Frequently Used Apps</string>
+    <string name="refreshed_toast">Refreshed app rankings</string>
+
+    <string name="section_appearance">Appearance</string>
+    <string name="label_theme">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="label_opacity">Card opacity</string>
+    <string name="opacity_percent_fmt">%d%%</string>
+    <string name="label_show_header">Show header ("Frequently used apps")</string>
+    <string name="label_show_labels">Show app labels</string>
+    <string name="label_reverse_order">Reverse order</string>
+    <string name="label_show_less">Compact view (Show less)</string>
+
+    <string name="section_layout">Layout &amp; Filtering</string>
+    <string name="label_columns">Columns</string>
+    <string name="cols_auto">Auto</string>
+    <string name="cols_4">4</string>
+    <string name="cols_5">5</string>
+    <string name="cols_6">6</string>
+    <string name="cols_7">7</string>
+    <string name="label_max_apps">Max apps</string>
+    <string name="max_25">25</string>
+    <string name="max_50">50</string>
+    <string name="label_scrollable_widget">Scrollable widget</string>
+    <string name="label_launcher_only">Launcher launches only (Microsoft Launcher mode)</string>
+    <string name="manage_hidden_apps_fmt">Manage Hidden Apps (%d)</string>
+    <string name="hidden_apps_title">Hide apps from widget</string>
+    <string name="search_apps_hint">Search installed apps…</string>
+    <string name="clear_all">Clear All</string>
+    <string name="save">Save</string>
+    <string name="hide_app_desc">Hide app</string>
+    <string name="app_hidden_toast">Hidden %1$s</string>
+    <string name="preview_header_fmt">Live Ranking Preview (%d apps)</string>
+
+    <!-- App Drawer -->
+    <string name="section_app_drawer">App Drawer</string>
+    <string name="label_drawer_icon_target">App Drawer icon opens</string>
+    <string name="drawer_target_built_in">Built-in Drawer</string>
+    <string name="drawer_target_native">Pixel / Native</string>
+    <string name="drawer_target_desc_built_in">Tapping the App Drawer icon opens the built-in Microsoft-style app drawer.</string>
+    <string name="drawer_target_desc_native">Tapping the App Drawer icon triggers Pixel UI\'s (or your default launcher\'s) native app drawer.</string>
+    <string name="drawer_app_label">App Drawer</string>
+    <string name="btn_open_app_drawer">Open App Drawer</string>
+    <string name="btn_open_built_in_drawer">Open Built-in Drawer</string>
+    <string name="btn_pin_app_drawer">Pin Drawer Icon</string>
+    <string name="native_drawer_unavailable_toast">Native launcher app drawer unavailable; opening built-in drawer</string>
+    <string name="pin_drawer_manual_hint">Find \"App Drawer\" (6-dot icon) in your launcher and drag it to your dock</string>
+    <string name="drawer_search_hint">Search</string>
+    <string name="drawer_empty">No matching apps</string>
+    <string name="voice_search_unavailable">Voice search unavailable on this device</string>
+    <string name="launch_failed_toast">Unable to open app</string>
+    <string name="menu_show_recent">Show recent apps</string>
+    <string name="menu_create_folder">Create folder</string>
+    <string name="menu_display_layout">Display layout</string>
+    <string name="menu_hidden_apps">Hidden apps</string>
+    <string name="menu_widget_settings">Widget settings</string>
+
+    <string name="drawer_layout_columns">Columns</string>
+    <string name="drawer_layout_icon_size">Icon size</string>
+    <string name="icon_size_small">Small</string>
+    <string name="icon_size_medium">Medium</string>
+    <string name="icon_size_large">Large</string>
+    <string name="drawer_layout_sort">Sort order</string>
+    <string name="sort_alpha">A–Z</string>
+    <string name="sort_most_used">Most used</string>
+    <string name="sort_install_date">Install date</string>
+    <string name="drawer_layout_opacity">Background opacity</string>
+    <string name="drawer_layout_blur">Wallpaper blur</string>
+    <string name="drawer_layout_auto_keyboard">Auto-open keyboard</string>
+    <string name="drawer_layout_show_private">Show Private space section</string>
+    <string name="drawer_layout_use_native">App Drawer icon opens Pixel / native drawer</string>
+
+    <string name="create_folder_title">New folder</string>
+    <string name="folder_name_hint">Folder name</string>
+    <string name="next_pick_apps">Pick apps</string>
+    <string name="edit_folder_apps_fmt">Apps in %1$s</string>
+    <string name="folder_add_apps">+ Add apps</string>
+    <string name="delete_folder">Delete folder</string>
+    <string name="rename_folder">Rename folder</string>
+    <string name="edit_folder_apps">Edit apps</string>
+    <string name="remove_from_folder">Remove from folder</string>
+    <string name="new_folder_option">+ Create new folder</string>
+    <string name="choose_folder_for_fmt">Add %1$s to folder</string>
+
+    <string name="menu_add_to_folder">Add to folder</string>
+    <string name="menu_hide_app">Hide app</string>
+    <string name="menu_app_info">App info</string>
+    <string name="menu_uninstall">Uninstall</string>
+
+    <string name="private_space_title">Private space</string>
+    <string name="private_space_unlocked_desc">Unlocked — apps inside are hidden when locked</string>
+    <string name="private_space_locked_desc">Locked — tap Unlock to view private apps</string>
+    <string name="private_space_restricted_desc">Android restricts Private Space apps to the default home launcher.</string>
+    <string name="private_space_lock">Lock</string>
+    <string name="private_space_unlock">Unlock</string>
+    <string name="private_space_settings_btn">Private space settings</string>
+    <string name="private_space_pixel_home_btn">Home screen</string>
+
+    <string name="hidden_apps_screen_title">Hidden apps</string>
+    <string name="hidden_apps_lock_switch">Lock hidden apps with Biometric / PIN</string>
+    <string name="hidden_apps_add_btn">+ Hide apps</string>
+    <string name="hidden_apps_empty">No hidden apps yet</string>
+    <string name="hidden_apps_unhide">Unhide</string>
+    <string name="hidden_apps_locked_msg">Hidden apps are locked</string>
+    <string name="hidden_apps_unlock_btn">Unlock</string>
+    <string name="hidden_apps_lock_title">Unlock hidden apps</string>
+    <string name="hidden_apps_lock_subtitle">Authenticate to view or manage hidden apps</string>
+    <string name="hidden_apps_no_credential_toast">Set a screen lock (PIN, pattern, or biometric) in Android Settings first</string>
+</resources>

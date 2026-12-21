@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C7191A18"
+    android:orientation="vertical">
+
+    <!-- Top Search Pill + Overflow Menu Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_drawer_search_pill"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_search" />
+
+            <EditText
+                android:id="@+id/etDrawerSearch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="@string/drawer_search_hint"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="#FFF2F2F2"
+                android:textColorHint="#99FFFFFF"
+                android:textSize="16sp" />
+
+            <ImageButton
+                android:id="@+id/btnVoiceOrClear"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/drawer_search_hint"
+                android:padding="8dp"
+                android:src="@drawable/ic_mic" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnDrawerMenu"
+            android:layout_width="40dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/widget_overflow_desc"
+            android:padding="8dp"
+            android:src="@drawable/ic_more_vert" />
+    </LinearLayout>
+
+    <!-- Main Grid + Right A-Z Index Bar + Floating Letter Bubble -->
+    <FrameLayout
+        android:id="@+id/drawerBody"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvDrawerApps"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="4dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvDrawerEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/drawer_empty"
+            android:textColor="#B3FFFFFF"
+            android:textSize="15sp"
+            android:visibility="gone" />
+
+        <com.frequentapps.widget.drawer.AlphabetIndexBarView
+            android:id="@+id/alphabetIndexBar"
+            android:layout_width="22dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="end"
+            android:paddingTop="6dp"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvLetterBubble"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="end|top"
+            android:layout_marginEnd="36dp"
+            android:background="@drawable/bg_letter_bubble"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:textColor="#FFFFFFFF"
+            android:textSize="22sp"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

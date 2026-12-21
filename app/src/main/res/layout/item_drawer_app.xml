@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="94dp"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_horizontal|top"
+    android:orientation="vertical"
+    android:paddingStart="3dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="3dp"
+    android:paddingBottom="4dp">
+
+    <ImageView
+        android:id="@+id/ivDrawerAppIcon"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/tvDrawerAppLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#FFF2F2F2"
+        android:textSize="13sp" />
+</LinearLayout>
